@@ -630,6 +630,14 @@
    },
    "library": "0554a9c495a18d84"
   },
+  "9160ccee6245e37e6b9c63cc7dcb18b6ee98a1ed205c65e5bf8a258283448389": {
+   "checkpoint": [
+    "f22e06e5-3b3f-48d2-a6b9-2f32dc20e707/56320",
+    "f835f455-7196-4230-b07e-b2108db6ffb5/24576"
+   ],
+   "full": {},
+   "library": "5020845f15176f18"
+  },
   "965bc2f7af1b47bdbc007bca553cc79073d1c1fe41ba8b18e55c653b780b7aa8": {
    "checkpoint": [
     "f22e06e5-3b3f-48d2-a6b9-2f32dc20e707/56320",
@@ -2891,6 +2899,32 @@
      [
       "898b5cfd1393f54fc269a9223f47b448e434e591a0dd1bc563f8c7cbe8f5cdfd",
       767246067,
+      null
+     ]
+    ]
+   }
+  },
+  "8c01fe6b1f05305c05a6bdb9f5f058d642d5d72e": {
+   "messages": {
+    "diff": null,
+    "ids": []
+   },
+   "names": [
+    "#39552 Warthog model"
+   ],
+   "open": true,
+   "pr": 39552,
+   "reason": "its weights match no known ONNX; it was built from checkpoint f835f455-7196-4230-b07e-b2108db6ffb5/24576, which comma has not published",
+   "since": 1796253792,
+   "sources": [
+    "comma:pull"
+   ],
+   "status": "unresolved",
+   "tree": {
+    "pkl": [
+     [
+      "9160ccee6245e37e6b9c63cc7dcb18b6ee98a1ed205c65e5bf8a258283448389",
+      764648487,
       null
      ]
     ]
