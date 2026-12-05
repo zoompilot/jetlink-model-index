@@ -828,6 +828,10 @@
    },
    "library": "0554a9c495a18d84"
   },
+  "sunnypilot:0960bdbddbe0de134de7dbdd92bff060ff1b27f91cf244bbbe06b562ab41fe70": {
+   "full": {},
+   "library": "5020845f15176f18"
+  },
   "sunnypilot:9be99d2ffbdc5ec2183f48d1342bceca629b4717339d81b509a426c35b7c73e0": {
    "full": {},
    "library": "5020845f15176f18"
@@ -2905,19 +2909,45 @@
    }
   },
   "8c01fe6b1f05305c05a6bdb9f5f058d642d5d72e": {
+   "artifacts": [
+    [
+     "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Warthog%20Model%20%28December%2002%2C%202026%29-921/driving_warthog_model_december_02_2026_tinygrad.pkl",
+     "0960bdbddbe0de134de7dbdd92bff060ff1b27f91cf244bbbe06b562ab41fe70"
+    ]
+   ],
+   "listing": {
+    "driving_models_chestnut_v28": {
+     "build_time": "2026-12-05T20:30:35Z",
+     "display_name": "Warthog Model (December 02, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 25,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "WM"
+    }
+   },
    "messages": {
     "diff": null,
     "ids": []
    },
    "names": [
-    "#39552 Warthog model"
+    "#39552 Warthog model",
+    "Warthog Model (December 02, 2026)"
    ],
    "open": true,
    "pr": 39552,
    "reason": "its weights match no known ONNX; it was built from checkpoint f835f455-7196-4230-b07e-b2108db6ffb5/24576, which comma has not published",
    "since": 1796253792,
    "sources": [
-    "comma:pull"
+    "comma:pull",
+    "sunnypilot:driving_models_chestnut_v28.json"
    ],
    "status": "unresolved",
    "tree": {
