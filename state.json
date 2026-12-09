@@ -477,6 +477,14 @@
   }
  },
  "pkls": {
+  "165e00a350b6361bf8fb06c296fb8e5f1f5b65464b48836bb88080f32d2b1ed0": {
+   "checkpoint": [
+    "f22e06e5-3b3f-48d2-a6b9-2f32dc20e707/56320",
+    "96459b27-133d-440c-9c50-3eb0f95bcb58/32768"
+   ],
+   "full": {},
+   "library": "5020845f15176f18"
+  },
   "16882f1695767f3727e042cdeb73a3329ea956bcee9be2e721fadff262266a3b": {
    "checkpoint": [
     "f22e06e5-3b3f-48d2-a6b9-2f32dc20e707/56320",
@@ -705,6 +713,14 @@
    },
    "library": "0554a9c495a18d84"
   },
+  "b6d68f7bd8e8f3c0ee3e82a785b536133a5fb0551b2bcb0febbeab0e57887c4f": {
+   "checkpoint": [
+    "2731feda-dc65-4944-a68a-fe71d5af5bd0/16384",
+    "2830994e-d7c2-4b46-83df-48d01d2efcd3/24576"
+   ],
+   "full": {},
+   "library": "5020845f15176f18"
+  },
   "cc75858d5e007b725b6264e194da4321d7874a212dc631b8f40a215dfd172cd2": {
    "checkpoint": [
     "b9facbcc-4d47-410e-b3ce-dfcbad12ba92/56320",
@@ -832,6 +848,10 @@
    "full": {},
    "library": "5020845f15176f18"
   },
+  "sunnypilot:0ee511a7f230d5055e0ad0a4861a3c38f9d421a73721618f1fbb4dc50a04ae97": {
+   "full": {},
+   "library": "5020845f15176f18"
+  },
   "sunnypilot:9be99d2ffbdc5ec2183f48d1342bceca629b4717339d81b509a426c35b7c73e0": {
    "full": {},
    "library": "5020845f15176f18"
@@ -846,6 +866,10 @@
    "library": "0554a9c495a18d84"
   },
   "sunnypilot:b42fec8f405c8f1d98c8a5ad8ca14c99d94b3de460461113f894f4366dd72520": {
+   "full": {},
+   "library": "5020845f15176f18"
+  },
+  "sunnypilot:ec04b7b2a2740ef6b0544bc76cd230c15a24a2bcc77c7813bd6a091a5491aae0": {
    "full": {},
    "library": "5020845f15176f18"
   }
@@ -1089,6 +1113,22 @@
      },
      "runner": "tinygrad",
      "short_name": "TTTTFBRL"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-13T18:26:41Z",
+     "display_name": "TTTTFBRLM (August 18, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 2,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "TTTTFBRL"
     }
    },
    "method": "tree",
@@ -1119,7 +1159,8 @@
     "sunnypilot:driving_models_chestnut_v25.json",
     "sunnypilot:driving_models_chestnut_v26.json",
     "sunnypilot:driving_models_chestnut_v27.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -1153,6 +1194,22 @@
      },
      "runner": "tinygrad",
      "short_name": "MDMV3"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-14T20:59:21Z",
+     "display_name": "Mountain Dew Model v3 (October 14, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 15,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "Master Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "MDMV3"
     }
    },
    "method": "weights",
@@ -1166,7 +1223,8 @@
    "sources": [
     "comma:master",
     "sunnypilot-history:driving_models_chestnut_v28.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -1220,6 +1278,81 @@
      [
       "b3864072b1cf3c662d7f293fd16aab7318f2717388c3ddb721f5d57474acde6b",
       799950476,
+      null
+     ]
+    ]
+   }
+  },
+  "2acfece9d7154f096c6ea80fb6a12a2923c0fa50": {
+   "artifacts": [
+    [
+     "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Springbock%20Model%20%28December%2008%2C%202026%29-925/driving_springbock_model_december_08_2026_tinygrad.pkl",
+     "ec04b7b2a2740ef6b0544bc76cd230c15a24a2bcc77c7813bd6a091a5491aae0"
+    ],
+    [
+     "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Springbock%20Model%20%28December%2008%2C%202026%29-926/driving_springbock_model_december_08_2026_tinygrad.pkl",
+     "ec04b7b2a2740ef6b0544bc76cd230c15a24a2bcc77c7813bd6a091a5491aae0"
+    ]
+   ],
+   "listing": {
+    "driving_models_chestnut_v28": {
+     "build_time": "2026-12-09T02:24:08Z",
+     "display_name": "Springbock Model (December 08, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 26,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "SM"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-12-09T02:23:49Z",
+     "display_name": "Springbock Model (December 08, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 27,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "SM"
+    }
+   },
+   "messages": {
+    "diff": null,
+    "ids": [
+     "96459b27"
+    ]
+   },
+   "names": [
+    "#39609 Springbock model",
+    "Springbock Model (December 08, 2026)"
+   ],
+   "open": true,
+   "pr": 39609,
+   "reason": "its weights match no known ONNX; it was built from checkpoint 96459b27-133d-440c-9c50-3eb0f95bcb58/32768, which comma has not published; it names export 96459b27, which comma has not published",
+   "since": 1796784437,
+   "sources": [
+    "comma:pull",
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
+   ],
+   "status": "unresolved",
+   "tree": {
+    "pkl": [
+     [
+      "165e00a350b6361bf8fb06c296fb8e5f1f5b65464b48836bb88080f32d2b1ed0",
+      764648487,
       null
      ]
     ]
@@ -1409,6 +1542,22 @@
      },
      "runner": "tinygrad",
      "short_name": "SM"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-13T16:37:52Z",
+     "display_name": "Sad Model (August 28, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 8,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "SM"
     }
    },
    "method": "tree",
@@ -1436,7 +1585,8 @@
     "sunnypilot:driving_models_chestnut_v25.json",
     "sunnypilot:driving_models_chestnut_v26.json",
     "sunnypilot:driving_models_chestnut_v27.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -1470,6 +1620,22 @@
      },
      "runner": "tinygrad",
      "short_name": "FDM"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-11-10T00:33:36Z",
+     "display_name": "Fidx Driving Model (November 08, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 21,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "FDM"
     }
    },
    "messages": {
@@ -1484,7 +1650,8 @@
    "reason": "its weights match no known ONNX; it was built from checkpoint e51ab461-5c51-4002-add9-4f6f10752aab/16384, which comma has not published; it names export e51ab461, which comma has not published",
    "since": 1794770996,
    "sources": [
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "unresolved",
    "tree": {
@@ -1520,6 +1687,22 @@
      },
      "runner": "tinygrad",
      "short_name": "FFM"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-24T18:35:41Z",
+     "display_name": "Flip Flop Model (October 23, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 17,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "FFM"
     }
    },
    "method": "weights-sunnypilot",
@@ -1531,7 +1714,8 @@
    "size": 768750198,
    "sources": [
     "sunnypilot-history:driving_models_chestnut_v28.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -1663,6 +1847,22 @@
      },
      "runner": "tinygrad",
      "short_name": "CTMV2"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-13T17:13:02Z",
+     "display_name": "Cinque Terre Model V2 (September 08, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 12,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "CTMV2"
     }
    },
    "method": "tree",
@@ -1684,7 +1884,8 @@
     "sunnypilot:driving_models_chestnut_v25.json",
     "sunnypilot:driving_models_chestnut_v26.json",
     "sunnypilot:driving_models_chestnut_v27.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -1896,6 +2097,22 @@
      },
      "runner": "tinygrad",
      "short_name": "BMV3"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-13T18:42:51Z",
+     "display_name": "BMRLNAP Model v3 (August 26, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 7,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "BMV3"
     }
    },
    "method": "tree",
@@ -1925,7 +2142,8 @@
     "sunnypilot:driving_models_chestnut_v25.json",
     "sunnypilot:driving_models_chestnut_v26.json",
     "sunnypilot:driving_models_chestnut_v27.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -2049,6 +2267,22 @@
      },
      "runner": "tinygrad",
      "short_name": "FTM"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-11-19T09:20:12Z",
+     "display_name": "Fairy tale model (November 18, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 22,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "FTM"
     }
    },
    "method": "weights",
@@ -2063,7 +2297,8 @@
    "size": 766137036,
    "sources": [
     "comma:pull",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -2313,6 +2548,22 @@
      },
      "runner": "tinygrad",
      "short_name": "IDM"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-13T19:40:15Z",
+     "display_name": "I Desire Model (August 21, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 4,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "IDM"
     }
    },
    "method": "tree",
@@ -2342,7 +2593,8 @@
     "sunnypilot:driving_models_chestnut_v25.json",
     "sunnypilot:driving_models_chestnut_v26.json",
     "sunnypilot:driving_models_chestnut_v27.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -2516,6 +2768,22 @@
      },
      "runner": "tinygrad",
      "short_name": "CTM"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-13T16:47:37Z",
+     "display_name": "Cinque Terre Model (September 04, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 11,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "CTM"
     }
    },
    "method": "tree",
@@ -2538,7 +2806,8 @@
     "sunnypilot:driving_models_chestnut_v25.json",
     "sunnypilot:driving_models_chestnut_v26.json",
     "sunnypilot:driving_models_chestnut_v27.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -2572,6 +2841,22 @@
      },
      "runner": "tinygrad",
      "short_name": "MDM"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-14T17:00:01Z",
+     "display_name": "Mountain Dew Model (October 10, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 14,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "Master Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "MDM"
     }
    },
    "method": "weights",
@@ -2587,7 +2872,8 @@
     "jetlink-history:extra_big_models.json",
     "jetlink:extra_big_models.json",
     "sunnypilot-history:driving_models_chestnut_v28.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -2799,6 +3085,22 @@
      },
      "runner": "tinygrad",
      "short_name": "BM"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-13T17:54:27Z",
+     "display_name": "BMRLNAP Model (August 20, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 3,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "BM"
     }
    },
    "method": "tree",
@@ -2827,7 +3129,8 @@
     "sunnypilot:driving_models_chestnut_v25.json",
     "sunnypilot:driving_models_chestnut_v26.json",
     "sunnypilot:driving_models_chestnut_v27.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -2931,6 +3234,22 @@
      },
      "runner": "tinygrad",
      "short_name": "WM"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-12-05T20:30:35Z",
+     "display_name": "Warthog Model (December 02, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 25,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "WM"
     }
    },
    "messages": {
@@ -2947,7 +3266,8 @@
    "since": 1796253792,
    "sources": [
     "comma:pull",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "unresolved",
    "tree": {
@@ -3127,6 +3447,22 @@
      },
      "runner": "tinygrad",
      "short_name": "BMV6"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-13T19:24:05Z",
+     "display_name": "BMRLNAP Model v6 (September 01, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 10,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "BMV6"
     }
    },
    "method": "tree",
@@ -3152,7 +3488,8 @@
     "sunnypilot:driving_models_chestnut_v25.json",
     "sunnypilot:driving_models_chestnut_v26.json",
     "sunnypilot:driving_models_chestnut_v27.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -3384,6 +3721,22 @@
      },
      "runner": "tinygrad",
      "short_name": "LS2"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-11-05T21:21:11Z",
+     "display_name": "Light Speed 2 (November 04, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 20,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "LS2"
     }
    },
    "method": "weights",
@@ -3397,7 +3750,8 @@
    "sources": [
     "comma:master",
     "sunnypilot-history:driving_models_chestnut_v28.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -3561,6 +3915,22 @@
      },
      "runner": "tinygrad",
      "short_name": "BMV2"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-13T17:37:33Z",
+     "display_name": "BMRLNAP Model v2 (August 24, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 6,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "BMV2"
     }
    },
    "method": "tree",
@@ -3589,7 +3959,8 @@
     "sunnypilot:driving_models_chestnut_v25.json",
     "sunnypilot:driving_models_chestnut_v26.json",
     "sunnypilot:driving_models_chestnut_v27.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -3623,6 +3994,22 @@
      },
      "runner": "tinygrad",
      "short_name": "FTMV1.1"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-11-22T04:42:30Z",
+     "display_name": "Fairy Tale Model v1.1 (November 20, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 23,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "FTMV1.1"
     }
    },
    "method": "weights",
@@ -3637,7 +4024,8 @@
    "size": 766137036,
    "sources": [
     "comma:pull",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -3758,6 +4146,22 @@
      },
      "runner": "tinygrad",
      "short_name": "CTV3M"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-13T16:28:04Z",
+     "display_name": "Cinque Terre V3 Model (September 17, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 13,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "Master Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "CTV3M"
     }
    },
    "method": "weights",
@@ -3777,7 +4181,8 @@
     "sunnypilot-history:driving_models_chestnut_v32.json",
     "sunnypilot:driving_models_chestnut_v26.json",
     "sunnypilot:driving_models_chestnut_v27.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -3899,6 +4304,22 @@
      },
      "runner": "tinygrad",
      "short_name": "LSMV1.1"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-30T08:59:39Z",
+     "display_name": "Light Speed Model v1.1 (October 29, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 19,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "LSMV1.1"
     }
    },
    "method": "weights",
@@ -3911,7 +4332,8 @@
    "size": 792305602,
    "sources": [
     "sunnypilot-history:driving_models_chestnut_v28.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -3919,6 +4341,56 @@
      [
       "33ba092837e85c20ead465050673d11fbac1dd17dbaebc6c9fd77e64186019a3",
       790445184,
+      null
+     ]
+    ]
+   }
+  },
+  "cb734f8b17dc5747c104f8de6d675223785e4aef": {
+   "artifacts": [
+    [
+     "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Behavior%20Conditioning%20Model%20%28December%2008%2C%202026%29-922/driving_behavior_conditioning_model_december_08_2026_tinygrad.pkl",
+     "0ee511a7f230d5055e0ad0a4861a3c38f9d421a73721618f1fbb4dc50a04ae97"
+    ]
+   ],
+   "listing": {
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-12-09T00:19:30Z",
+     "display_name": "Behavior Conditioning Model (December 08, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 26,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "BCM"
+    }
+   },
+   "messages": {
+    "diff": null,
+    "ids": [
+     "2830994e"
+    ]
+   },
+   "names": [
+    "Behavior Conditioning Model (December 08, 2026)"
+   ],
+   "reason": "its weights match no known ONNX; it was built from checkpoint 2830994e-d7c2-4b46-83df-48d01d2efcd3/24576, which comma has not published; it names export 2830994e, which comma has not published",
+   "since": 1796784437,
+   "sources": [
+    "sunnypilot:driving_models_chestnut_v29.json"
+   ],
+   "status": "unresolved",
+   "tree": {
+    "pkl": [
+     [
+      "b6d68f7bd8e8f3c0ee3e82a785b536133a5fb0551b2bcb0febbeab0e57887c4f",
+      765722041,
       null
      ]
     ]
@@ -4163,6 +4635,22 @@
      },
      "runner": "tinygrad",
      "short_name": "HBM"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-13T18:10:39Z",
+     "display_name": "Happy Birthday Model (August 24, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 5,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "HBM"
     }
    },
    "method": "tree",
@@ -4191,7 +4679,8 @@
     "sunnypilot:driving_models_chestnut_v25.json",
     "sunnypilot:driving_models_chestnut_v26.json",
     "sunnypilot:driving_models_chestnut_v27.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -4247,6 +4736,22 @@
      },
      "runner": "tinygrad",
      "short_name": "TTM"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-17T13:31:18Z",
+     "display_name": "Train Track Model (October 16, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 16,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "TTM"
     }
    },
    "method": "weights",
@@ -4262,7 +4767,8 @@
    "sources": [
     "comma:pull",
     "sunnypilot-history:driving_models_chestnut_v28.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -4298,6 +4804,22 @@
      },
      "runner": "tinygrad",
      "short_name": "LSM"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-29T12:51:19Z",
+     "display_name": "Light Speed Model (October 29, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 18,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "LSM"
     }
    },
    "method": "weights",
@@ -4309,7 +4831,8 @@
    "size": 792305602,
    "sources": [
     "sunnypilot-history:driving_models_chestnut_v28.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -4441,6 +4964,22 @@
      },
      "runner": "tinygrad",
      "short_name": "ED"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-11-22T00:06:36Z",
+     "display_name": "ETCW Driving (November 21, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 24,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "ED"
     }
    },
    "messages": {
@@ -4453,7 +4992,8 @@
    "reason": "its weights match no known ONNX; it was built from checkpoint dff05387-0aca-4769-abde-afa3e98f6f17/32768, which comma has not published",
    "since": 1795307380,
    "sources": [
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "unresolved",
    "tree": {
@@ -4751,6 +5291,22 @@
      },
      "runner": "tinygrad",
      "short_name": "BMV4"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-13T17:22:39Z",
+     "display_name": "BMRLNAP Model v4 (August 30, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 9,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "Master Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "BMV4"
     }
    },
    "method": "tree",
@@ -4778,7 +5334,8 @@
     "sunnypilot:driving_models_chestnut_v25.json",
     "sunnypilot:driving_models_chestnut_v26.json",
     "sunnypilot:driving_models_chestnut_v27.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -4952,6 +5509,22 @@
      },
      "runner": "tinygrad",
      "short_name": "LM"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-13T17:00:54Z",
+     "display_name": "Lebowski Model (July 01, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 0,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "Master Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "LM"
     }
    },
    "method": "tree",
@@ -4985,7 +5558,8 @@
     "sunnypilot:driving_models_chestnut_v25.json",
     "sunnypilot:driving_models_chestnut_v26.json",
     "sunnypilot:driving_models_chestnut_v27.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
@@ -5155,6 +5729,22 @@
      },
      "runner": "tinygrad",
      "short_name": "TT"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-10-13T19:10:52Z",
+     "display_name": "Tee Time (August 18, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 1,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "TT"
     }
    },
    "method": "tree",
@@ -5185,7 +5775,8 @@
     "sunnypilot:driving_models_chestnut_v25.json",
     "sunnypilot:driving_models_chestnut_v26.json",
     "sunnypilot:driving_models_chestnut_v27.json",
-    "sunnypilot:driving_models_chestnut_v28.json"
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
    ],
    "status": "resolved",
    "tree": {
