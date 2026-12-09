@@ -524,6 +524,14 @@
    },
    "library": "0554a9c495a18d84"
   },
+  "449d3c61c1c64e054f34f42a64313ee5525c3ebcbeb0452dfc89c0f4c69fbf56": {
+   "checkpoint": [
+    "f22e06e5-3b3f-48d2-a6b9-2f32dc20e707/56320",
+    "c5a2b4de-7dd6-407d-bb01-051c67e1716e/24576"
+   ],
+   "full": {},
+   "library": "5020845f15176f18"
+  },
   "4937fc6f04367b28328fe3bc0d1463a245725d039ddaab29406cc565fd5c8ed4": {
    "checkpoint": [
     "b9facbcc-4d47-410e-b3ce-dfcbad12ba92/56320",
@@ -866,6 +874,10 @@
    "library": "0554a9c495a18d84"
   },
   "sunnypilot:b42fec8f405c8f1d98c8a5ad8ca14c99d94b3de460461113f894f4366dd72520": {
+   "full": {},
+   "library": "5020845f15176f18"
+  },
+  "sunnypilot:d5d2768fe16969a869f6dd93615005ef697aef7c69d6bd17f756106db0361c2b": {
    "full": {},
    "library": "5020845f15176f18"
   },
@@ -1338,7 +1350,7 @@
     "#39609 Springbock model",
     "Springbock Model (December 08, 2026)"
    ],
-   "open": true,
+   "open": false,
    "pr": 39609,
    "reason": "its weights match no known ONNX; it was built from checkpoint 96459b27-133d-440c-9c50-3eb0f95bcb58/32768, which comma has not published; it names export 96459b27, which comma has not published",
    "since": 1796784437,
@@ -3165,6 +3177,26 @@
     ]
    }
   },
+  "83fa09bf8b2979aed56d5e638e4a0d2d3c0aadb8": {
+   "names": [
+    "Springbock model (#39609)"
+   ],
+   "reason": "its weights match no known ONNX; it was built from checkpoint 96459b27-133d-440c-9c50-3eb0f95bcb58/32768, which comma has not published, and its commit could not be read: https://github.com/commaai/openpilot/pull/39609.patch: HTTP Error 503: Service Unavailable",
+   "since": 1796835744,
+   "sources": [
+    "comma:master"
+   ],
+   "status": "unresolved",
+   "tree": {
+    "pkl": [
+     [
+      "165e00a350b6361bf8fb06c296fb8e5f1f5b65464b48836bb88080f32d2b1ed0",
+      764648487,
+      null
+     ]
+    ]
+   }
+  },
   "85476c4bceeea005357be283f23dce90b390e724": {
    "method": "weights",
    "names": [
@@ -3206,6 +3238,28 @@
      [
       "898b5cfd1393f54fc269a9223f47b448e434e591a0dd1bc563f8c7cbe8f5cdfd",
       767246067,
+      null
+     ]
+    ]
+   }
+  },
+  "8bd17aa7f4c1741a9a9ff4aa947ab48341c5a904": {
+   "names": [
+    "#39609 Springbock model"
+   ],
+   "open": false,
+   "pr": 39609,
+   "reason": "its weights match no known ONNX; it was built from checkpoint 96459b27-133d-440c-9c50-3eb0f95bcb58/32768, which comma has not published, and its commit could not be read: https://github.com/commaai/openpilot/pull/39609.patch: HTTP Error 503: Service Unavailable",
+   "since": 1796835744,
+   "sources": [
+    "comma:pull"
+   ],
+   "status": "unresolved",
+   "tree": {
+    "pkl": [
+     [
+      "165e00a350b6361bf8fb06c296fb8e5f1f5b65464b48836bb88080f32d2b1ed0",
+      764648487,
       null
      ]
     ]
@@ -3603,6 +3657,75 @@
      [
       "cc75858d5e007b725b6264e194da4321d7874a212dc631b8f40a215dfd172cd2",
       799992286,
+      null
+     ]
+    ]
+   }
+  },
+  "ac0f90ebba3987bd7cfb64c6d902b14d69a14dfe": {
+   "artifacts": [
+    [
+     "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Impala%20Model%20%28December%2008%2C%202026%29-927/driving_impala_model_december_08_2026_tinygrad.pkl",
+     "d5d2768fe16969a869f6dd93615005ef697aef7c69d6bd17f756106db0361c2b"
+    ],
+    [
+     "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Impala%20Model%20%28December%2008%2C%202026%29-928/driving_impala_model_december_08_2026_tinygrad.pkl",
+     "d5d2768fe16969a869f6dd93615005ef697aef7c69d6bd17f756106db0361c2b"
+    ]
+   ],
+   "listing": {
+    "driving_models_chestnut_v28": {
+     "build_time": "2026-12-09T16:41:09Z",
+     "display_name": "Impala Model (December 08, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 27,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "IM"
+    },
+    "driving_models_chestnut_v29": {
+     "build_time": "2026-12-09T16:41:23Z",
+     "display_name": "Impala Model (December 08, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 28,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "IM"
+    }
+   },
+   "names": [
+    "#39613 Impala model",
+    "Impala Model (December 08, 2026)"
+   ],
+   "open": true,
+   "pr": 39613,
+   "reason": "its weights match no known ONNX; it was built from checkpoint c5a2b4de-7dd6-407d-bb01-051c67e1716e/24576, which comma has not published, and its commit could not be read: https://github.com/commaai/openpilot/pull/39613.patch: HTTP Error 503: Service Unavailable",
+   "since": 1796835744,
+   "sources": [
+    "comma:pull",
+    "sunnypilot:driving_models_chestnut_v28.json",
+    "sunnypilot:driving_models_chestnut_v29.json"
+   ],
+   "status": "unresolved",
+   "tree": {
+    "pkl": [
+     [
+      "449d3c61c1c64e054f34f42a64313ee5525c3ebcbeb0452dfc89c0f4c69fbf56",
+      764648487,
       null
      ]
     ]
