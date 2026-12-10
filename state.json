@@ -1,5 +1,75 @@
 {
  "hf_commits": {
+  "0b9d74164b782e17056581933a59d93c8f483498": {
+   "01effc679eb46d6036ce0302673a87fe2dcfcc95a679daeeb929679e53c3647a": {
+    "export": "96244b1f-6c4e-4adc-848d-eccd0b44b182/12800/big_driving_supercombo.onnx",
+    "size": 814591107
+   },
+   "350a47ea36e554fb71634c7361b2c2a2a3da07ecb211a4c6cff3d2c3013d1d82": {
+    "export": "26ada517-d522-4c97-b358-c91c34bf40b1/16384/big_driving_supercombo.onnx",
+    "size": 69671018
+   },
+   "35976b11be3904eb78e32f7dc55a6abf8e9433ac5aa391a1998f1e9ce001b199": {
+    "export": "1365126a-e71e-4778-be00-8ab92dc82c09/12864/big_driving_supercombo.onnx",
+    "size": 768750198
+   },
+   "404a18cfd86d29637d20c697dfde245bb47c666ae016730ab674c65f4d1e1aa4": {
+    "export": "f78ed37d-afad-4dbc-8050-40ea885eedde/12864/big_driving_supercombo.onnx",
+    "size": 766354845
+   },
+   "4372a461bf5f28e4b85d9e9c9606f7c4d20430e195e4bba87b3db7d76c1f776d": {
+    "export": "c5a2b4de-7dd6-407d-bb01-051c67e1716e/24576/big_driving_supercombo.onnx",
+    "size": 766137036
+   },
+   "4eca9a8288968bf0a7d2e0d783b2d4cf02438ed189b06d25380872f06ec7c772": {
+    "export": "f835f455-7196-4230-b07e-b2108db6ffb5/24576/big_driving_supercombo.onnx",
+    "size": 766224136
+   },
+   "6274eb4a3f3eb7ad1ab341d222bbba2ba709b06645dbbd15ac4971d6cb22ab21": {
+    "export": "f22b8b34-0983-4185-a453-a87b73798d61/16384/big_driving_supercombo.onnx",
+    "size": 792305602
+   },
+   "833d8f965c5db6dcfdf4ef6a5ac29e1470283b3e10bb6c0fd9094c3cca5b6432": {
+    "export": "96459b27-133d-440c-9c50-3eb0f95bcb58/32768/big_driving_supercombo.onnx",
+    "size": 766137036
+   },
+   "87fe86ca0813c099efddf9173ba503be2e40ea4c5362c36812a44141f4cb07d4": {
+    "export": "8d736683-fed4-4e48-96fd-eae5d9d5bc56/12864/big_driving_supercombo.onnx",
+    "size": 792430559
+   },
+   "909a140019050a9d7f00db22dd4f4085928d2af9474a82244672ddab964f95a8": {
+    "export": "ea2f516f-f758-42be-a245-913bb818a64f/32768/big_driving_supercombo.onnx",
+    "size": 768749892
+   },
+   "bc125a9af33033ded89ac1886e27dbbe296da285275b2eb8fc0b5edb35b56c41": {
+    "export": "e0623b24-06b0-46e7-9f2b-79d38cfea203/32768/big_driving_supercombo.onnx",
+    "size": 766137036
+   },
+   "be6030a8b0c6a5a0d8b77675c6f1bd652ccfc32c818fbb914b2bc4a8799345b7": {
+    "export": "3f1a78e6-9a79-4d85-b796-1cd573bd5a3a/32768/big_driving_supercombo.onnx",
+    "size": 766137036
+   },
+   "c392ba1aa1b4b89e850366024fa6c1beac1f1fdc3a7182e3c3b0234c55e08eeb": {
+    "export": "870a4823-d2ec-4b9a-8015-b947e9901fc7/12864/big_driving_supercombo.onnx",
+    "size": 792487890
+   },
+   "c7b300083b8dd6ce17545ef52edb6b577e3a805e6372f9f9343090604690242f": {
+    "export": "1a421175-db71-4e3d-9d62-e2166421b02b/12864/big_driving_supercombo.onnx",
+    "size": 766320181
+   },
+   "ceb38c593005b3338aee4ca057d5ad9ee64c58f8fdba0b41641a9d4cc6c36e36": {
+    "export": "6b5b705f-4a05-4f30-9c37-9c51b8dc5ffc/12800/big_driving_supercombo.onnx",
+    "size": 792467570
+   },
+   "d2523a08c8228028358d260368f28c69afbf2b9210a32df4e9afcacb9b528737": {
+    "export": "2e54b310-8aec-4921-940d-050e97d73506/24576/big_driving_supercombo.onnx",
+    "size": 749774001
+   },
+   "ef60867c007aae2da342f84fb5689e2801a1ff9affacecb32acd9f0a89614332": {
+    "export": "2830994e-d7c2-4b46-83df-48d01d2efcd3/24576/big_driving_supercombo.onnx",
+    "size": 767337190
+   }
+  },
   "159e38e0d011989879b410e6943e812c8ddbbe6a": {
    "01effc679eb46d6036ce0302673a87fe2dcfcc95a679daeeb929679e53c3647a": {
     "export": "96244b1f-6c4e-4adc-848d-eccd0b44b182/12800/big_driving_supercombo.onnx",
@@ -71,6 +141,72 @@
    }
   },
   "4dec20dd1c691db87872dfb550b881c3a18b4352": {},
+  "64907183bd7315d3f263eed10e0339e611b4e1e0": {
+   "01effc679eb46d6036ce0302673a87fe2dcfcc95a679daeeb929679e53c3647a": {
+    "export": "96244b1f-6c4e-4adc-848d-eccd0b44b182/12800/big_driving_supercombo.onnx",
+    "size": 814591107
+   },
+   "350a47ea36e554fb71634c7361b2c2a2a3da07ecb211a4c6cff3d2c3013d1d82": {
+    "export": "26ada517-d522-4c97-b358-c91c34bf40b1/16384/big_driving_supercombo.onnx",
+    "size": 69671018
+   },
+   "35976b11be3904eb78e32f7dc55a6abf8e9433ac5aa391a1998f1e9ce001b199": {
+    "export": "1365126a-e71e-4778-be00-8ab92dc82c09/12864/big_driving_supercombo.onnx",
+    "size": 768750198
+   },
+   "404a18cfd86d29637d20c697dfde245bb47c666ae016730ab674c65f4d1e1aa4": {
+    "export": "f78ed37d-afad-4dbc-8050-40ea885eedde/12864/big_driving_supercombo.onnx",
+    "size": 766354845
+   },
+   "4372a461bf5f28e4b85d9e9c9606f7c4d20430e195e4bba87b3db7d76c1f776d": {
+    "export": "c5a2b4de-7dd6-407d-bb01-051c67e1716e/24576/big_driving_supercombo.onnx",
+    "size": 766137036
+   },
+   "4eca9a8288968bf0a7d2e0d783b2d4cf02438ed189b06d25380872f06ec7c772": {
+    "export": "f835f455-7196-4230-b07e-b2108db6ffb5/24576/big_driving_supercombo.onnx",
+    "size": 766224136
+   },
+   "6274eb4a3f3eb7ad1ab341d222bbba2ba709b06645dbbd15ac4971d6cb22ab21": {
+    "export": "f22b8b34-0983-4185-a453-a87b73798d61/16384/big_driving_supercombo.onnx",
+    "size": 792305602
+   },
+   "833d8f965c5db6dcfdf4ef6a5ac29e1470283b3e10bb6c0fd9094c3cca5b6432": {
+    "export": "96459b27-133d-440c-9c50-3eb0f95bcb58/32768/big_driving_supercombo.onnx",
+    "size": 766137036
+   },
+   "87fe86ca0813c099efddf9173ba503be2e40ea4c5362c36812a44141f4cb07d4": {
+    "export": "8d736683-fed4-4e48-96fd-eae5d9d5bc56/12864/big_driving_supercombo.onnx",
+    "size": 792430559
+   },
+   "909a140019050a9d7f00db22dd4f4085928d2af9474a82244672ddab964f95a8": {
+    "export": "ea2f516f-f758-42be-a245-913bb818a64f/32768/big_driving_supercombo.onnx",
+    "size": 768749892
+   },
+   "bc125a9af33033ded89ac1886e27dbbe296da285275b2eb8fc0b5edb35b56c41": {
+    "export": "e0623b24-06b0-46e7-9f2b-79d38cfea203/32768/big_driving_supercombo.onnx",
+    "size": 766137036
+   },
+   "be6030a8b0c6a5a0d8b77675c6f1bd652ccfc32c818fbb914b2bc4a8799345b7": {
+    "export": "3f1a78e6-9a79-4d85-b796-1cd573bd5a3a/32768/big_driving_supercombo.onnx",
+    "size": 766137036
+   },
+   "c392ba1aa1b4b89e850366024fa6c1beac1f1fdc3a7182e3c3b0234c55e08eeb": {
+    "export": "870a4823-d2ec-4b9a-8015-b947e9901fc7/12864/big_driving_supercombo.onnx",
+    "size": 792487890
+   },
+   "c7b300083b8dd6ce17545ef52edb6b577e3a805e6372f9f9343090604690242f": {
+    "export": "1a421175-db71-4e3d-9d62-e2166421b02b/12864/big_driving_supercombo.onnx",
+    "size": 766320181
+   },
+   "ceb38c593005b3338aee4ca057d5ad9ee64c58f8fdba0b41641a9d4cc6c36e36": {
+    "export": "6b5b705f-4a05-4f30-9c37-9c51b8dc5ffc/12800/big_driving_supercombo.onnx",
+    "size": 792467570
+   },
+   "d2523a08c8228028358d260368f28c69afbf2b9210a32df4e9afcacb9b528737": {
+    "export": "2e54b310-8aec-4921-940d-050e97d73506/24576/big_driving_supercombo.onnx",
+    "size": 749774001
+   }
+  },
   "7403afab439b7d87053813aa47ad95e98ab360c0": {
    "01effc679eb46d6036ce0302673a87fe2dcfcc95a679daeeb929679e53c3647a": {
     "export": "96244b1f-6c4e-4adc-848d-eccd0b44b182/12800/big_driving_supercombo.onnx",
@@ -482,8 +618,13 @@
     "f22e06e5-3b3f-48d2-a6b9-2f32dc20e707/56320",
     "96459b27-133d-440c-9c50-3eb0f95bcb58/32768"
    ],
-   "full": {},
-   "library": "5020845f15176f18"
+   "full": {
+    "833d8f965c5db6dcfdf4ef6a5ac29e1470283b3e10bb6c0fd9094c3cca5b6432": [
+     0.9963,
+     true
+    ]
+   },
+   "library": "c28d2642b91e49b7"
   },
   "16882f1695767f3727e042cdeb73a3329ea956bcee9be2e721fadff262266a3b": {
    "checkpoint": [
@@ -529,8 +670,13 @@
     "f22e06e5-3b3f-48d2-a6b9-2f32dc20e707/56320",
     "c5a2b4de-7dd6-407d-bb01-051c67e1716e/24576"
    ],
-   "full": {},
-   "library": "5020845f15176f18"
+   "full": {
+    "4372a461bf5f28e4b85d9e9c9606f7c4d20430e195e4bba87b3db7d76c1f776d": [
+     0.9963,
+     true
+    ]
+   },
+   "library": "c28d2642b91e49b7"
   },
   "4937fc6f04367b28328fe3bc0d1463a245725d039ddaab29406cc565fd5c8ed4": {
    "checkpoint": [
@@ -651,8 +797,13 @@
     "f22e06e5-3b3f-48d2-a6b9-2f32dc20e707/56320",
     "f835f455-7196-4230-b07e-b2108db6ffb5/24576"
    ],
-   "full": {},
-   "library": "5020845f15176f18"
+   "full": {
+    "4eca9a8288968bf0a7d2e0d783b2d4cf02438ed189b06d25380872f06ec7c772": [
+     0.9963,
+     true
+    ]
+   },
+   "library": "c28d2642b91e49b7"
   },
   "965bc2f7af1b47bdbc007bca553cc79073d1c1fe41ba8b18e55c653b780b7aa8": {
    "checkpoint": [
@@ -673,7 +824,7 @@
     "dff05387-0aca-4769-abde-afa3e98f6f17/32768"
    ],
    "full": {},
-   "library": "5020845f15176f18"
+   "library": "c28d2642b91e49b7"
   },
   "a5fc6813f45be5673382d6571a5fc598a7cd8e47c534101fbc3a45767c169c53": {
    "checkpoint": [
@@ -726,8 +877,13 @@
     "2731feda-dc65-4944-a68a-fe71d5af5bd0/16384",
     "2830994e-d7c2-4b46-83df-48d01d2efcd3/24576"
    ],
-   "full": {},
-   "library": "5020845f15176f18"
+   "full": {
+    "ef60867c007aae2da342f84fb5689e2801a1ff9affacecb32acd9f0a89614332": [
+     0.9963,
+     true
+    ]
+   },
+   "library": "c28d2642b91e49b7"
   },
   "cc75858d5e007b725b6264e194da4321d7874a212dc631b8f40a215dfd172cd2": {
    "checkpoint": [
@@ -795,7 +951,7 @@
     "e51ab461-5c51-4002-add9-4f6f10752aab/16384"
    ],
    "full": {},
-   "library": "5020845f15176f18"
+   "library": "c28d2642b91e49b7"
   },
   "e20cde17a9b0a397524c5f0745c5ac47393fd9db40d10f3ea928e6c1fafef4b7": {
    "gone_at": 1796614691
@@ -862,7 +1018,7 @@
   },
   "sunnypilot:9be99d2ffbdc5ec2183f48d1342bceca629b4717339d81b509a426c35b7c73e0": {
    "full": {},
-   "library": "5020845f15176f18"
+   "library": "c28d2642b91e49b7"
   },
   "sunnypilot:9dc368ef20a3624dc94d8e604b0221789aaed6939f6f4075a651ffe060709192": {
    "full": {
@@ -875,7 +1031,7 @@
   },
   "sunnypilot:b42fec8f405c8f1d98c8a5ad8ca14c99d94b3de460461113f894f4366dd72520": {
    "full": {},
-   "library": "5020845f15176f18"
+   "library": "c28d2642b91e49b7"
   },
   "sunnypilot:d5d2768fe16969a869f6dd93615005ef697aef7c69d6bd17f756106db0361c2b": {
    "full": {},
@@ -1346,20 +1502,22 @@
      "96459b27"
     ]
    },
+   "method": "weights",
    "names": [
     "#39609 Springbock model",
     "Springbock Model (December 08, 2026)"
    ],
+   "oid": "833d8f965c5db6dcfdf4ef6a5ac29e1470283b3e10bb6c0fd9094c3cca5b6432",
    "open": false,
    "pr": 39609,
-   "reason": "its weights match no known ONNX; it was built from checkpoint 96459b27-133d-440c-9c50-3eb0f95bcb58/32768, which comma has not published; it names export 96459b27, which comma has not published",
    "since": 1796784437,
+   "size": 766137036,
    "sources": [
     "comma:pull",
     "sunnypilot:driving_models_chestnut_v28.json",
     "sunnypilot:driving_models_chestnut_v29.json"
    ],
-   "status": "unresolved",
+   "status": "resolved",
    "tree": {
     "pkl": [
      [
@@ -3178,15 +3336,17 @@
    }
   },
   "83fa09bf8b2979aed56d5e638e4a0d2d3c0aadb8": {
+   "method": "weights",
    "names": [
     "Springbock model (#39609)"
    ],
-   "reason": "its weights match no known ONNX; it was built from checkpoint 96459b27-133d-440c-9c50-3eb0f95bcb58/32768, which comma has not published, and its commit could not be read: https://github.com/commaai/openpilot/pull/39609.patch: HTTP Error 503: Service Unavailable",
+   "oid": "833d8f965c5db6dcfdf4ef6a5ac29e1470283b3e10bb6c0fd9094c3cca5b6432",
    "since": 1796835744,
+   "size": 766137036,
    "sources": [
     "comma:master"
    ],
-   "status": "unresolved",
+   "status": "resolved",
    "tree": {
     "pkl": [
      [
@@ -3244,17 +3404,19 @@
    }
   },
   "8bd17aa7f4c1741a9a9ff4aa947ab48341c5a904": {
+   "method": "weights",
    "names": [
     "#39609 Springbock model"
    ],
+   "oid": "833d8f965c5db6dcfdf4ef6a5ac29e1470283b3e10bb6c0fd9094c3cca5b6432",
    "open": false,
    "pr": 39609,
-   "reason": "its weights match no known ONNX; it was built from checkpoint 96459b27-133d-440c-9c50-3eb0f95bcb58/32768, which comma has not published, and its commit could not be read: https://github.com/commaai/openpilot/pull/39609.patch: HTTP Error 503: Service Unavailable",
    "since": 1796835744,
+   "size": 766137036,
    "sources": [
     "comma:pull"
    ],
-   "status": "unresolved",
+   "status": "resolved",
    "tree": {
     "pkl": [
      [
@@ -3310,20 +3472,22 @@
     "diff": null,
     "ids": []
    },
+   "method": "weights",
    "names": [
     "#39552 Warthog model",
     "Warthog Model (December 02, 2026)"
    ],
-   "open": true,
+   "oid": "4eca9a8288968bf0a7d2e0d783b2d4cf02438ed189b06d25380872f06ec7c772",
+   "open": false,
    "pr": 39552,
-   "reason": "its weights match no known ONNX; it was built from checkpoint f835f455-7196-4230-b07e-b2108db6ffb5/24576, which comma has not published",
    "since": 1796253792,
+   "size": 766224136,
    "sources": [
     "comma:pull",
     "sunnypilot:driving_models_chestnut_v28.json",
     "sunnypilot:driving_models_chestnut_v29.json"
    ],
-   "status": "unresolved",
+   "status": "resolved",
    "tree": {
     "pkl": [
      [
@@ -3707,20 +3871,22 @@
      "short_name": "IM"
     }
    },
+   "method": "weights",
    "names": [
     "#39613 Impala model",
     "Impala Model (December 08, 2026)"
    ],
+   "oid": "4372a461bf5f28e4b85d9e9c9606f7c4d20430e195e4bba87b3db7d76c1f776d",
    "open": true,
    "pr": 39613,
-   "reason": "its weights match no known ONNX; it was built from checkpoint c5a2b4de-7dd6-407d-bb01-051c67e1716e/24576, which comma has not published, and its commit could not be read: https://github.com/commaai/openpilot/pull/39613.patch: HTTP Error 503: Service Unavailable",
    "since": 1796835744,
+   "size": 766137036,
    "sources": [
     "comma:pull",
     "sunnypilot:driving_models_chestnut_v28.json",
     "sunnypilot:driving_models_chestnut_v29.json"
    ],
-   "status": "unresolved",
+   "status": "resolved",
    "tree": {
     "pkl": [
      [
@@ -4500,15 +4666,17 @@
      "2830994e"
     ]
    },
+   "method": "weights",
    "names": [
     "Behavior Conditioning Model (December 08, 2026)"
    ],
-   "reason": "its weights match no known ONNX; it was built from checkpoint 2830994e-d7c2-4b46-83df-48d01d2efcd3/24576, which comma has not published; it names export 2830994e, which comma has not published",
+   "oid": "ef60867c007aae2da342f84fb5689e2801a1ff9affacecb32acd9f0a89614332",
    "since": 1796784437,
+   "size": 767337190,
    "sources": [
     "sunnypilot:driving_models_chestnut_v29.json"
    ],
-   "status": "unresolved",
+   "status": "resolved",
    "tree": {
     "pkl": [
      [

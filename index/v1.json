@@ -2,6 +2,70 @@
  "default": "be5faaedf153f7f1d1303d2b74f20b1b784605aa",
  "models": [
   {
+   "build_time": "2026-12-09T16:41:23Z",
+   "catalog": "driving_models_chestnut_v29",
+   "environment": "development",
+   "folder": "2026 Deep RL Models",
+   "generation": "12",
+   "index": 28,
+   "is_20hz": true,
+   "minimum_selector_version": "21",
+   "name": "Impala Model (December 08, 2026)",
+   "oid": "4372a461bf5f28e4b85d9e9c9606f7c4d20430e195e4bba87b3db7d76c1f776d",
+   "ref": "ac0f90ebba3987bd7cfb64c6d902b14d69a14dfe",
+   "runner": "tinygrad",
+   "short_name": "IM",
+   "size": 766137036
+  },
+  {
+   "build_time": "2026-12-09T02:23:49Z",
+   "catalog": "driving_models_chestnut_v29",
+   "environment": "development",
+   "folder": "2026 Deep RL Models",
+   "generation": "12",
+   "index": 27,
+   "is_20hz": true,
+   "minimum_selector_version": "21",
+   "name": "Springbock Model (December 08, 2026)",
+   "oid": "833d8f965c5db6dcfdf4ef6a5ac29e1470283b3e10bb6c0fd9094c3cca5b6432",
+   "ref": "2acfece9d7154f096c6ea80fb6a12a2923c0fa50",
+   "runner": "tinygrad",
+   "short_name": "SM",
+   "size": 766137036
+  },
+  {
+   "build_time": "2026-12-09T00:19:30Z",
+   "catalog": "driving_models_chestnut_v29",
+   "environment": "development",
+   "folder": "2026 Deep RL Models",
+   "generation": "12",
+   "index": 26,
+   "is_20hz": true,
+   "minimum_selector_version": "21",
+   "name": "Behavior Conditioning Model (December 08, 2026)",
+   "oid": "ef60867c007aae2da342f84fb5689e2801a1ff9affacecb32acd9f0a89614332",
+   "ref": "cb734f8b17dc5747c104f8de6d675223785e4aef",
+   "runner": "tinygrad",
+   "short_name": "BCM",
+   "size": 767337190
+  },
+  {
+   "build_time": "2026-12-05T20:30:35Z",
+   "catalog": "driving_models_chestnut_v29",
+   "environment": "development",
+   "folder": "2026 Deep RL Models",
+   "generation": "12",
+   "index": 25,
+   "is_20hz": true,
+   "minimum_selector_version": "21",
+   "name": "Warthog Model (December 02, 2026)",
+   "oid": "4eca9a8288968bf0a7d2e0d783b2d4cf02438ed189b06d25380872f06ec7c772",
+   "ref": "8c01fe6b1f05305c05a6bdb9f5f058d642d5d72e",
+   "runner": "tinygrad",
+   "short_name": "WM",
+   "size": 766224136
+  },
+  {
    "build_time": "2026-11-22T04:42:30Z",
    "catalog": "driving_models_chestnut_v29",
    "environment": "development",
@@ -400,9 +464,17 @@
    "export": "f78ed37d-afad-4dbc-8050-40ea885eedde/12864/big_driving_supercombo.onnx",
    "size": 766354845
   },
+  "4372a461bf5f28e4b85d9e9c9606f7c4d20430e195e4bba87b3db7d76c1f776d": {
+   "export": "c5a2b4de-7dd6-407d-bb01-051c67e1716e/24576/big_driving_supercombo.onnx",
+   "size": 766137036
+  },
   "471f372751d5931e939320c211e35b7255f8fa8015125b3b3fd48ef43020257e": {
    "export": null,
    "size": 195490097
+  },
+  "4eca9a8288968bf0a7d2e0d783b2d4cf02438ed189b06d25380872f06ec7c772": {
+   "export": "f835f455-7196-4230-b07e-b2108db6ffb5/24576/big_driving_supercombo.onnx",
+   "size": 766224136
   },
   "57a3bf0c312dbf14c054b8f7f9282d1bc9216b44476f2c842c18bb9bca0a41f8": {
    "export": null,
@@ -423,6 +495,10 @@
   "6fee5937923c74848df4a63f6239eb6331c6274dd4bdb7a5d6ec0388a8b543d5": {
    "export": null,
    "size": 766018462
+  },
+  "833d8f965c5db6dcfdf4ef6a5ac29e1470283b3e10bb6c0fd9094c3cca5b6432": {
+   "export": "96459b27-133d-440c-9c50-3eb0f95bcb58/32768/big_driving_supercombo.onnx",
+   "size": 766137036
   },
   "87fe86ca0813c099efddf9173ba503be2e40ea4c5362c36812a44141f4cb07d4": {
    "export": "8d736683-fed4-4e48-96fd-eae5d9d5bc56/12864/big_driving_supercombo.onnx",
@@ -480,6 +556,10 @@
    "export": null,
    "size": 765950064
   },
+  "ef60867c007aae2da342f84fb5689e2801a1ff9affacecb32acd9f0a89614332": {
+   "export": "2830994e-d7c2-4b46-83df-48d01d2efcd3/24576/big_driving_supercombo.onnx",
+   "size": 767337190
+  },
   "f3669cb7c8a9a8a13fcd6a8575958dd09a9ec76d9c9072ccdc76fad7cfa3a28d": {
    "export": null,
    "size": 765955335
@@ -520,6 +600,11 @@
    "method": "weights",
    "oid": "87fe86ca0813c099efddf9173ba503be2e40ea4c5362c36812a44141f4cb07d4",
    "size": 792430559
+  },
+  "2acfece9d7154f096c6ea80fb6a12a2923c0fa50": {
+   "method": "weights",
+   "oid": "833d8f965c5db6dcfdf4ef6a5ac29e1470283b3e10bb6c0fd9094c3cca5b6432",
+   "size": 766137036
   },
   "2fb4ac4aa0b2e6438ae2b8330295aa71df9a184a": {
    "method": "tree",
@@ -641,6 +726,11 @@
    "oid": "35976b11be3904eb78e32f7dc55a6abf8e9433ac5aa391a1998f1e9ce001b199",
    "size": 768750198
   },
+  "83fa09bf8b2979aed56d5e638e4a0d2d3c0aadb8": {
+   "method": "weights",
+   "oid": "833d8f965c5db6dcfdf4ef6a5ac29e1470283b3e10bb6c0fd9094c3cca5b6432",
+   "size": 766137036
+  },
   "85476c4bceeea005357be283f23dce90b390e724": {
    "method": "weights",
    "oid": "35976b11be3904eb78e32f7dc55a6abf8e9433ac5aa391a1998f1e9ce001b199",
@@ -650,6 +740,16 @@
    "method": "weights",
    "oid": "35976b11be3904eb78e32f7dc55a6abf8e9433ac5aa391a1998f1e9ce001b199",
    "size": 768750198
+  },
+  "8bd17aa7f4c1741a9a9ff4aa947ab48341c5a904": {
+   "method": "weights",
+   "oid": "833d8f965c5db6dcfdf4ef6a5ac29e1470283b3e10bb6c0fd9094c3cca5b6432",
+   "size": 766137036
+  },
+  "8c01fe6b1f05305c05a6bdb9f5f058d642d5d72e": {
+   "method": "weights",
+   "oid": "4eca9a8288968bf0a7d2e0d783b2d4cf02438ed189b06d25380872f06ec7c772",
+   "size": 766224136
   },
   "963f3f4fdc43ff633231e90bf1c33ec861d4eb1e": {
    "method": "weights",
@@ -685,6 +785,11 @@
    "method": "weights",
    "oid": "1563b85f6bd00d9e2edf50bdb69646f0d95d5ac0f218d5abe3fe54a13427d71b",
    "size": 792485215
+  },
+  "ac0f90ebba3987bd7cfb64c6d902b14d69a14dfe": {
+   "method": "weights",
+   "oid": "4372a461bf5f28e4b85d9e9c9606f7c4d20430e195e4bba87b3db7d76c1f776d",
+   "size": 766137036
   },
   "ad4c9cdf1857034bb06c12e4b0cfba093e6ae3d6": {
    "method": "weights",
@@ -750,6 +855,11 @@
    "method": "weights",
    "oid": "6274eb4a3f3eb7ad1ab341d222bbba2ba709b06645dbbd15ac4971d6cb22ab21",
    "size": 792305602
+  },
+  "cb734f8b17dc5747c104f8de6d675223785e4aef": {
+   "method": "weights",
+   "oid": "ef60867c007aae2da342f84fb5689e2801a1ff9affacecb32acd9f0a89614332",
+   "size": 767337190
   },
   "ce7bd51bd24284523610da91e7df672a7ca0c6be": {
    "method": "weights",
@@ -840,14 +950,8 @@
  "schema": 1,
  "unresolved": {
   "0e0c7c711d82992c98bcaea58e47bb50a255616a": "Mountain Dew (#39045), reverted in #39046: export ea1600cb was never published and comma no longer serves the pkl",
-  "2acfece9d7154f096c6ea80fb6a12a2923c0fa50": "its weights match no known ONNX; it was built from checkpoint 96459b27-133d-440c-9c50-3eb0f95bcb58/32768, which comma has not published; it names export 96459b27, which comma has not published",
   "3471915de772c645d60a563cc3c335b17da1fe0b": "its weights match no known ONNX; it was built from checkpoint e51ab461-5c51-4002-add9-4f6f10752aab/16384, which comma has not published; it names export e51ab461, which comma has not published",
-  "83fa09bf8b2979aed56d5e638e4a0d2d3c0aadb8": "its weights match no known ONNX; it was built from checkpoint 96459b27-133d-440c-9c50-3eb0f95bcb58/32768, which comma has not published, and its commit could not be read: https://github.com/commaai/openpilot/pull/39609.patch: HTTP Error 503: Service Unavailable",
-  "8bd17aa7f4c1741a9a9ff4aa947ab48341c5a904": "its weights match no known ONNX; it was built from checkpoint 96459b27-133d-440c-9c50-3eb0f95bcb58/32768, which comma has not published, and its commit could not be read: https://github.com/commaai/openpilot/pull/39609.patch: HTTP Error 503: Service Unavailable",
-  "8c01fe6b1f05305c05a6bdb9f5f058d642d5d72e": "its weights match no known ONNX; it was built from checkpoint f835f455-7196-4230-b07e-b2108db6ffb5/24576, which comma has not published",
-  "ac0f90ebba3987bd7cfb64c6d902b14d69a14dfe": "its weights match no known ONNX; it was built from checkpoint c5a2b4de-7dd6-407d-bb01-051c67e1716e/24576, which comma has not published, and its commit could not be read: https://github.com/commaai/openpilot/pull/39613.patch: HTTP Error 503: Service Unavailable",
   "bea3fd4f6e8429bb50e1e0fcb0a202a036c39335": "Mountain Dew (#39045) PR head: export ea1600cb was never published and comma no longer serves the pkl",
-  "cb734f8b17dc5747c104f8de6d675223785e4aef": "its weights match no known ONNX; it was built from checkpoint 2830994e-d7c2-4b46-83df-48d01d2efcd3/24576, which comma has not published; it names export 2830994e, which comma has not published",
   "f50b5f1923deb9cd553b91dfac8f52ffa9c3420b": "its weights match no known ONNX; it was built from checkpoint dff05387-0aca-4769-abde-afa3e98f6f17/32768, which comma has not published"
  }
 }
