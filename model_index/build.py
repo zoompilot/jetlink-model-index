@@ -399,12 +399,15 @@ class Run:
   def learn_io(self, oids) -> None:
     """Each ONNX's inputs and outputs, read once from its tail and kept in the library."""
     todo = [o for o in dict.fromkeys(oids) if o in self.library and 'io' not in self.library[o]][:IO_PER_RUN]
-    for oid in todo:
-      def read(oid=oid):
-        entry = {**self.library[oid], 'io': graph.graph_io(oid, self.library[oid]['size'])}
-        self.library[oid] = entry
-        _write(LIBRARY / f'{oid}.json', entry)
-      self.guard(f'inputs of {oid[:16]}', read)
+
+    def keep(oid, future):
+      entry = {**self.library[oid], 'io': future.result()}
+      self.library[oid] = entry
+      _write(LIBRARY / f'{oid}.json', entry)
+
+    with ThreadPoolExecutor(PROBE_THREADS) as ex:
+      for oid, future in [(oid, ex.submit(graph.graph_io, oid, self.library[oid]['size'])) for oid in todo]:
+        self.guard(f'inputs of {oid[:16]}', keep, oid, future)
 
   def settle_inputs(self, ref: str) -> None:
     """A resolved ref's extra inputs: `inputs` {name: value} when every one
@@ -415,13 +418,9 @@ class Run:
     if io is None:
       return   # not read yet: whatever an earlier run settled stands
     extra = graph.extra_inputs(io)
-    if not extra:
-      e.pop('inputs', None)
-      e.pop('input_problems', None)
-      return
     problems = [why for name, info in extra.items() if (why := graph.unfeedable(name, info))]
     values = dict((self.overrides.get(ref) or {}).get('inputs') or {})
-    if not problems and set(extra) - set(values):
+    if extra and not problems and set(extra) - set(values):
       if 'modeld' not in e or set(e['modeld']) != set(extra):
         # a commit's code never changes: read once
         e['modeld'] = graph.modeld_values(graph.modeld_sources(ref), extra)
@@ -437,7 +436,7 @@ class Run:
     e.pop('input_problems', None)
     if problems:
       e['input_problems'] = problems
-    else:
+    elif extra:
       e['inputs'] = {name: values[name] for name in extra}
 
   # --- publishing --------------------------------------------------------
@@ -462,7 +461,7 @@ class Run:
         model, rank = {'name': name, 'folder': PR_FOLDER, 'pr': e['pr'], 'short_name': f'#{e["pr"]}'}, (0, (False, 0), e['pr'])
       else:
         continue
-      model = {'ref': ref, 'oid': e['oid'], 'size': e['size'], **model, **({'inputs': e['inputs']} if e.get('inputs') else {})}
+      model = {'ref': ref, 'oid': e['oid'], 'size': e['size'], **model}
       model['folder'] = self.folders.get(ref) or model['folder'] or 'Other Models'
       model['short_name'] = model.get('short_name') or ref[:7]
       if e['oid'] not in best or rank > best[e['oid']][0]:

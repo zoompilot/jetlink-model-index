@@ -125,7 +125,7 @@ def test_a_model_with_a_value_for_its_extra_input_is_listed_with_it(tmp_path, mo
   run.settle_inputs('bc')
   index = run.index()
   assert index['refs']['bc']['inputs'] == {'behavior_cond': 1.0}
-  assert index['models'][0]['inputs'] == {'behavior_cond': 1.0}
+  assert [m['ref'] for m in index['models']] == ['bc']
   assert run.reports()[0] == ''
 
 
@@ -141,7 +141,7 @@ def test_an_override_gives_the_value(tmp_path, monkeypatch):
   run = run_with(tmp_path, monkeypatch, BEHAVIOR_IO, sources={'modeld.py': 'X = 1\n'},
                  overrides='{"refs": {"bc": {"inputs": {"behavior_cond": 0.5}}}}')
   run.settle_inputs('bc')
-  assert run.index()['models'][0]['inputs'] == {'behavior_cond': 0.5}
+  assert run.index()['refs']['bc']['inputs'] == {'behavior_cond': 0.5}
 
 
 def test_an_input_that_is_not_a_few_floats_is_reported(tmp_path, monkeypatch):
@@ -168,4 +168,5 @@ def test_a_model_without_extra_inputs_is_untouched(tmp_path, monkeypatch):
   io = {**BEHAVIOR_IO, 'inputs': {k: v for k, v in BEHAVIOR_IO['inputs'].items() if k != 'behavior_cond'}}
   run = run_with(tmp_path, monkeypatch, io, sources={})
   run.settle_inputs('bc')
-  assert 'inputs' not in run.index()['models'][0]
+  index = run.index()
+  assert index['models'] and 'inputs' not in index['refs']['bc']

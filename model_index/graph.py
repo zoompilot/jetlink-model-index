@@ -27,6 +27,7 @@ from __future__ import annotations
 import ast
 
 from model_index import lfs, net
+from model_index.weights import _varint
 
 # What jetlink consumes itself, by layout: jetlink/spec.py STATEFUL_INPUTS and
 # QUEUED_INPUTS. A stateful graph also takes each state_<q> it returns as next_state_<q>.
@@ -45,17 +46,6 @@ MARGIN = 64 << 10
 
 _GRAPH_TAIL_FIELDS = {11, 12, 13, 14, 15, 16}   # input, output, value_info, ..., metadata_props
 _MODEL_TAIL_FIELDS = {8, 9, 10, 14, 20, 25}     # opset_import, ..., metadata_props, training_info, functions
-
-
-def _varint(b, i: int) -> tuple[int, int]:
-  result = shift = 0
-  while True:
-    c = b[i]
-    i += 1
-    result |= (c & 0x7f) << shift
-    shift += 7
-    if c < 0x80:
-      return result, i
 
 
 def _field(b, i: int) -> tuple[int, int, int | None, tuple[int, int] | None, int]:
@@ -257,8 +247,8 @@ def _npy_target(node) -> str | None:
 
 def modeld_values(sources: dict[str, str], wanted) -> dict[str, dict]:
   """For each input in `wanted`: {'value': x} when comma's modeld writes it
-  one constant x and nothing else that is a constant, {'dynamic': True} when it
-  writes it only what changes (modeld's inputs), and {'problem': why} otherwise."""
+  one constant x (and perhaps its inputs' values too), else {'problem': why}:
+  no constant, only modeld's inputs, or more than one constant."""
   found: dict[str, dict] = {n: {'constants': set(), 'dynamic': False} for n in wanted}
   for text in sources.values():
     try:

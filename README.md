@@ -40,7 +40,7 @@ and every comma reads the answer.
   newest catalog model's `is_20hz`, `generation`, `environment` and `runner`.
 - `default` is the model a Jetson runs with nothing picked: `overrides.json` `default`, as the list
   names it (its own entry, or the one listing its ONNX). Changing it needs no release.
-- `inputs`, on a ref and on its listed model, is there only for an ONNX that takes an input jetlink
+- `inputs`, on a ref, is there only for an ONNX that takes an input jetlink
   does not feed itself (comma's behavior-conditioned models' `behavior_cond`): each such input's
   value, `{"behavior_cond": 1.0}`. jetlink sends it when modeld gives none. See below.
 - The bytes behind an oid are on comma's LFS servers: the HuggingFace bucket `commaai/openpilot-lfs`
