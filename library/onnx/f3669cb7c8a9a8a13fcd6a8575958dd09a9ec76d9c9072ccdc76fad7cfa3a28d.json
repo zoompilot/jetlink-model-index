@@ -1,5 +1,61 @@
 {
  "export": null,
+ "io": {
+  "inputs": {
+   "action_t": {
+    "shape": [
+     1,
+     2
+    ],
+    "type": 10
+   },
+   "big_img": {
+    "shape": [
+     1,
+     12,
+     128,
+     256
+    ],
+    "type": 2
+   },
+   "desire_pulse": {
+    "shape": [
+     1,
+     33,
+     8
+    ],
+    "type": 10
+   },
+   "features_buffer": {
+    "shape": [
+     1,
+     32,
+     32,
+     512
+    ],
+    "type": 10
+   },
+   "img": {
+    "shape": [
+     1,
+     12,
+     128,
+     256
+    ],
+    "type": 2
+   },
+   "traffic_convention": {
+    "shape": [
+     1,
+     2
+    ],
+    "type": 10
+   }
+  },
+  "outputs": [
+   "outputs"
+  ]
+ },
  "size": 765955335,
  "sources": [
   "tree:9d683c06518c0358fb402f38468a7030700c38ac"

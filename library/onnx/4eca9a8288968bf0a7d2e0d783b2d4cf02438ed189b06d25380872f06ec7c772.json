@@ -1,5 +1,70 @@
 {
  "export": "f835f455-7196-4230-b07e-b2108db6ffb5/24576/big_driving_supercombo.onnx",
+ "io": {
+  "inputs": {
+   "action_t": {
+    "shape": [
+     1,
+     2
+    ],
+    "type": 1
+   },
+   "desire": {
+    "shape": [
+     8
+    ],
+    "type": 1
+   },
+   "new_img": {
+    "shape": [
+     2,
+     6,
+     128,
+     256
+    ],
+    "type": 2
+   },
+   "state_desire_q": {
+    "shape": [
+     132,
+     1,
+     8
+    ],
+    "type": 1
+   },
+   "state_feat_q": {
+    "shape": [
+     128,
+     1,
+     16384
+    ],
+    "type": 1
+   },
+   "state_img_q": {
+    "shape": [
+     2,
+     5,
+     6,
+     128,
+     256
+    ],
+    "type": 2
+   },
+   "traffic_convention": {
+    "shape": [
+     1,
+     2
+    ],
+    "type": 1
+   }
+  },
+  "outputs": [
+   "outputs",
+   "next_state_img_q",
+   "next_state_desire_q",
+   "next_state_feat_q"
+  ]
+ },
  "size": 766224136,
  "sources": [
   "huggingface:f835f455-7196-4230-b07e-b2108db6ffb5/24576/big_driving_supercombo.onnx"

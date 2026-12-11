@@ -4642,6 +4642,9 @@
      "0ee511a7f230d5055e0ad0a4861a3c38f9d421a73721618f1fbb4dc50a04ae97"
     ]
    ],
+   "inputs": {
+    "behavior_cond": 1.0
+   },
    "listing": {
     "driving_models_chestnut_v29": {
      "build_time": "2026-12-09T00:19:30Z",
@@ -4667,6 +4670,11 @@
     ]
    },
    "method": "weights",
+   "modeld": {
+    "behavior_cond": {
+     "value": 1.0
+    }
+   },
    "names": [
     "Behavior Conditioning Model (December 08, 2026)"
    ],
