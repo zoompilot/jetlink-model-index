@@ -19,6 +19,12 @@ A ref resolves by the most certain evidence it has (METHODS, best first):
   or the export their subjects name.
 The first four are final; a ref resolved by the last two is tried again.
 
+Then each resolved ref's inputs (graph.py): an ONNX that takes an input
+jetlink does not feed itself (behavior_cond) is published with the value
+comma's modeld gives it at that commit, and is listed only when every such
+input has one. One without goes in the report instead of the list, as do
+inputs that are not a few floats.
+
 The library is every ONNX comma has published: each export in its HuggingFace
 model repo, now or in its history, and each ONNX any known commit has in its
 tree. Only the current exports name a checkpoint or a message's export: a
@@ -41,7 +47,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from model_index import lfs, net, sources, weights
+from model_index import graph, lfs, net, sources, weights
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / 'state.json'
@@ -57,6 +63,8 @@ METHODS = ('override', 'tree', 'weights', 'weights-sunnypilot', 'checkpoint', 'm
 FINAL = frozenset(METHODS[:4])
 RESULT = ('status', 'reason', 'oid', 'size', 'method', 'ambiguous', 'checkpoint_disagrees')
 ANCESTORS = 40
+# ONNX whose inputs are read in one run: a few MB of range requests each
+IO_PER_RUN = 60
 GONE_RECHECK = 7 * 86400
 # a ref still unchecked by its weights this long after it turned up needs a human: something upstream moved
 STALE = 2 * 86400
@@ -386,6 +394,52 @@ class Run:
     else:
       settle(e, status, reason=why)
 
+  # --- inputs beyond jetlink's own ----------------------------------------
+
+  def learn_io(self, oids) -> None:
+    """Each ONNX's inputs and outputs, read once from its tail and kept in the library."""
+    todo = [o for o in dict.fromkeys(oids) if o in self.library and 'io' not in self.library[o]][:IO_PER_RUN]
+    for oid in todo:
+      def read(oid=oid):
+        entry = {**self.library[oid], 'io': graph.graph_io(oid, self.library[oid]['size'])}
+        self.library[oid] = entry
+        _write(LIBRARY / f'{oid}.json', entry)
+      self.guard(f'inputs of {oid[:16]}', read)
+
+  def settle_inputs(self, ref: str) -> None:
+    """A resolved ref's extra inputs: `inputs` {name: value} when every one
+    has a value (overrides.json's, else comma's modeld's at the ref), else
+    `input_problems`. Neither for an ONNX that takes none."""
+    e = self.refs[ref]
+    io = (self.library.get(e.get('oid')) or {}).get('io')
+    if io is None:
+      return   # not read yet: whatever an earlier run settled stands
+    extra = graph.extra_inputs(io)
+    if not extra:
+      e.pop('inputs', None)
+      e.pop('input_problems', None)
+      return
+    problems = [why for name, info in extra.items() if (why := graph.unfeedable(name, info))]
+    values = dict((self.overrides.get(ref) or {}).get('inputs') or {})
+    if not problems and set(extra) - set(values):
+      if 'modeld' not in e or set(e['modeld']) != set(extra):
+        # a commit's code never changes: read once
+        e['modeld'] = graph.modeld_values(graph.modeld_sources(ref), extra)
+      for name in extra:
+        if name not in values:
+          found = e['modeld'].get(name, {})
+          if 'value' in found:
+            values[name] = found['value']
+          else:
+            problems.append(found.get('problem', f'no value for {name}'))
+    # only now, so a run that could not read modeld keeps the last answer
+    e.pop('inputs', None)
+    e.pop('input_problems', None)
+    if problems:
+      e['input_problems'] = problems
+    else:
+      e['inputs'] = {name: values[name] for name in extra}
+
   # --- publishing --------------------------------------------------------
 
   def models(self, resolved: set[str]) -> list[dict]:
@@ -396,7 +450,7 @@ class Run:
     a short name."""
     best: dict[str, tuple] = {}
     for ref, e in self.refs.items():
-      if ref not in resolved:
+      if ref not in resolved or e.get('input_problems'):
         continue
       if e.get('listing'):
         catalog, listing = max(e['listing'].items(), key=lambda kv: (_catalog_rank(kv[0]), int(kv[1].get('index', 0))))
@@ -408,7 +462,7 @@ class Run:
         model, rank = {'name': name, 'folder': PR_FOLDER, 'pr': e['pr'], 'short_name': f'#{e["pr"]}'}, (0, (False, 0), e['pr'])
       else:
         continue
-      model = {'ref': ref, 'oid': e['oid'], 'size': e['size'], **model}
+      model = {'ref': ref, 'oid': e['oid'], 'size': e['size'], **model, **({'inputs': e['inputs']} if e.get('inputs') else {})}
       model['folder'] = self.folders.get(ref) or model['folder'] or 'Other Models'
       model['short_name'] = model.get('short_name') or ref[:7]
       if e['oid'] not in best or rank > best[e['oid']][0]:
@@ -426,7 +480,8 @@ class Run:
     refs, unresolved = {}, {}
     for ref, e in sorted(self.refs.items()):
       if e.get('status') == 'resolved':
-        refs[ref] = {'oid': e['oid'], 'size': e['size'], 'method': e['method'], **({'ambiguous': True} if e.get('ambiguous') else {})}
+        refs[ref] = {'oid': e['oid'], 'size': e['size'], 'method': e['method'], **({'ambiguous': True} if e.get('ambiguous') else {}),
+                     **({'inputs': e['inputs']} if e.get('inputs') else {})}
       else:
         unresolved[ref] = e.get('reason') or e.get('status') or 'not looked at yet'
     onnx = {o: {'size': x['size'], 'export': x.get('export')} for o, x in sorted(self.library.items())}
@@ -452,6 +507,8 @@ class Run:
       days = f' for {(self.now - e.get("since", self.now)) // 86400} days' if stale else ''
       if e.get('status') == 'unresolved':
         human.append(f'- `{ref}` {name}: {e.get("reason", "")}')
+      elif e.get('input_problems'):
+        human.append(f'- `{ref}` {name}: not listed, jetlink would run it on zeros: {"; ".join(e["input_problems"])}')
       elif e.get('checkpoint_disagrees'):
         human.append(f'- `{ref}` {name}: its weights are {e["oid"][:12]}, but its pkl names checkpoint ONNX {e["checkpoint_disagrees"][:12]}')
       elif e.get('status') == 'pending':
@@ -497,6 +554,10 @@ def main(argv=None) -> int:
         run.guard(f'`{ref}`', run.add_onnx, e['tree']['onnx'][0], e['tree']['onnx'][1], f'tree:{ref}')
     for ref in sorted(run.refs):
       run.guard(f'`{ref}`', run.resolve, ref)
+    resolved = sorted(r for r, e in run.refs.items() if e.get('status') == 'resolved')
+    run.learn_io(run.refs[r]['oid'] for r in resolved)
+    for ref in resolved:
+      run.guard(f'inputs of `{ref}`', run.settle_inputs, ref)
 
   index = run.index()
   _write(STATE, run.state)

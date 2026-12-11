@@ -40,6 +40,9 @@ and every comma reads the answer.
   newest catalog model's `is_20hz`, `generation`, `environment` and `runner`.
 - `default` is the model a Jetson runs with nothing picked: `overrides.json` `default`, as the list
   names it (its own entry, or the one listing its ONNX). Changing it needs no release.
+- `inputs`, on a ref and on its listed model, is there only for an ONNX that takes an input jetlink
+  does not feed itself (comma's behavior-conditioned models' `behavior_cond`): each such input's
+  value, `{"behavior_cond": 1.0}`. jetlink sends it when modeld gives none. See below.
 - The bytes behind an oid are on comma's LFS servers: the HuggingFace bucket `commaai/openpilot-lfs`
   (where comma's own LFS client stores objects since #39206), the older GitLab and HuggingFace
   `openpilot-lfs` LFS endpoints, and HuggingFace `openpilot_driving_models` for exports.
@@ -71,6 +74,22 @@ its weights can be checked.
 
 A pkl that matches nothing is retried whenever the library grows. When comma's own commit
 messages name an export it never uploaded, the report says so.
+
+## Inputs jetlink does not feed itself
+
+jetlink feeds a model its frame, its state or history queues and `desire`, `traffic_convention`
+and `action_t`. Anything else a graph takes is an extra input, which jetlink sends as a few floats
+a frame. For each resolved ref (`model_index/graph.py`):
+
+1. The ONNX's inputs and outputs are read from its last few MB by range requests, once, and kept
+   in the library (`io`). A graph's input list comes after all its initializers.
+2. For an extra input, the value is the one constant comma's modeld writes it at that commit,
+   read from the code (`self.npy['behavior_cond'][:] = BEHAVIOR_COND` and
+   `BEHAVIOR_COND = float(os.getenv('BEHAVIOR_COND', '1.0'))`), never run. Kept in `state.json`.
+   `overrides.json` `{"refs": {"<ref>": {"inputs": {"<name>": <value>}}}}` gives one instead.
+3. A model whose extra input has no value, or is not a few floats (more than 64 values, not a
+   float, no fixed size), is not listed and goes in the issue: jetlink would run it on zeros or
+   could not send it. A comma refuses such a model too.
 
 ## Sources, checked every hour
 

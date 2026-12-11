@@ -155,6 +155,21 @@ def head(pointer: Pointer, n: int = 1 << 16) -> bytes:
   raise net.NetworkError(f'no server would serve the head of {pointer.oid[:16]}')
 
 
+def tail(pointer: Pointer, n: int) -> bytes:
+  """The last `n` bytes of an object, by a suffix range request. A server
+  that answers with the whole object instead (no Content-Range) is passed
+  over: its first bytes are not the last."""
+  rng = {'Range': f'bytes=-{n}'}
+  for _, url in _sources(pointer):
+    try:
+      body, headers = net.request(url, headers=rng, limit=n + 1)
+    except (net.NetworkError, net.NotFound):
+      continue
+    if headers.get('Content-Range', '').endswith(f'/{pointer.size}') and len(body) == min(n, pointer.size):
+      return body
+  raise net.NetworkError(f'no server would serve the tail of {pointer.oid[:16]}')
+
+
 def _hasher(pointer: Pointer):
   # a git blob's oid is the sha1 of a header and its bytes
   return hashlib.sha1(f'blob {pointer.size}\0'.encode()) if len(pointer.oid) == 40 else hashlib.sha256()
