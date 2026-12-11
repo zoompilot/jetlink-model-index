@@ -4,6 +4,8 @@ Copyright (c) 2026-, Zeph Leggett.
 This file is part of jetlink-model-index and is licensed under the MIT License.
 See the LICENSE file in the root directory for more details.
 """
+from pathlib import Path
+
 import pytest
 
 from model_index import build, graph
@@ -36,25 +38,15 @@ class ModelState:
 '''
 
 
-def onnx_tail(inputs: dict, outputs: list[str]) -> bytes:
-  onnx = pytest.importorskip('onnx')
-  from onnx import TensorProto, helper
-  import numpy as np
-  graph_ = helper.make_graph(
-    [helper.make_node('Identity', ['x'], [outputs[0]])], 'g',
-    [helper.make_tensor_value_info(n, t, s) for n, (t, s) in inputs.items()],
-    [helper.make_tensor_value_info(n, TensorProto.FLOAT, [1]) for n in outputs],
-    # an initializer big enough that the inputs come well after the margin
-    initializer=[onnx.numpy_helper.from_array(np.arange(40_000, dtype=np.float32), 'w')])
-  model = helper.make_model(graph_, opset_imports=[helper.make_opsetid('', 17)])
-  model.metadata_props.add(key='output_slices', value='x')
-  return model.SerializeToString()
+# a graph taking x (1,) float, behavior_cond (1, 1) float and new_img
+# (2, 6, 8, 16) uint8, giving outputs and next_x, after a 160 KB initializer so
+# the inputs come well after the margin; made once with onnx's helper, which CI
+# does not install
+CONDITIONED_TAIL = Path(__file__).parent / 'fixtures' / 'conditioned_tail.onnx'
 
 
 def test_the_inputs_are_read_from_the_tail_alone():
-  from onnx import TensorProto
-  data = onnx_tail({'x': (TensorProto.FLOAT, [1]), 'behavior_cond': (TensorProto.FLOAT, [1, 1]), 'new_img': (TensorProto.UINT8, [2, 6, 8, 16])},
-                   ['outputs', 'next_x'])
+  data = CONDITIONED_TAIL.read_bytes()
   start, io = graph.parse_tail(data[-20_000:])
   assert list(io['inputs']) == ['x', 'behavior_cond', 'new_img']
   assert io['inputs']['behavior_cond'] == {'type': 1, 'shape': [1, 1]}
