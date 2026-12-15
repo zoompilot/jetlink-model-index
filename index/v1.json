@@ -2,6 +2,22 @@
  "default": "be5faaedf153f7f1d1303d2b74f20b1b784605aa",
  "models": [
   {
+   "build_time": "2026-12-15T02:48:58Z",
+   "catalog": "driving_models_chestnut_v28",
+   "environment": "development",
+   "folder": "2026 Deep RL Models",
+   "generation": "12",
+   "index": 28,
+   "is_20hz": true,
+   "minimum_selector_version": "21",
+   "name": "Impala Model v1.1 (December 14, 2026)",
+   "oid": "d7767e9228fd795b4221a40d35812819a9bb139917e2030064e9205d3b2572a9",
+   "ref": "0c1ee5a8ddf4d3aaea3eaa180cdc25a3761c201d",
+   "runner": "tinygrad",
+   "short_name": "IMV1.1",
+   "size": 766140256
+  },
+  {
    "build_time": "2026-12-09T16:41:23Z",
    "catalog": "driving_models_chestnut_v29",
    "environment": "development",
@@ -548,6 +564,10 @@
    "export": "2e54b310-8aec-4921-940d-050e97d73506/24576/big_driving_supercombo.onnx",
    "size": 749774001
   },
+  "d7767e9228fd795b4221a40d35812819a9bb139917e2030064e9205d3b2572a9": {
+   "export": "3b61cf0d-354e-4e73-b2a1-2abb5df26500/24576/big_driving_supercombo.onnx",
+   "size": 766140256
+  },
   "dcd96339cae7ca50a04377be1edd9574d9cba1cbec5ab91b142d77bd5248d6b9": {
    "export": null,
    "size": 1757087312
@@ -577,9 +597,9 @@
    "size": 768749892
   },
   "0c1ee5a8ddf4d3aaea3eaa180cdc25a3761c201d": {
-   "method": "message",
-   "oid": "4372a461bf5f28e4b85d9e9c9606f7c4d20430e195e4bba87b3db7d76c1f776d",
-   "size": 766137036
+   "method": "weights",
+   "oid": "d7767e9228fd795b4221a40d35812819a9bb139917e2030064e9205d3b2572a9",
+   "size": 766140256
   },
   "17476effed0a1433ea596c79a581f150ce54fa5f": {
    "method": "weights",
