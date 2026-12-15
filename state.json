@@ -639,6 +639,14 @@
    },
    "library": "7b7ad6ed4edbd97d"
   },
+  "18687cf8ad052b1f5f365d7fe6649797222c0f5201717eb8559b8e2321a21258": {
+   "checkpoint": [
+    "f22e06e5-3b3f-48d2-a6b9-2f32dc20e707/56320",
+    "3b61cf0d-354e-4e73-b2a1-2abb5df26500/24576"
+   ],
+   "full": {},
+   "library": "c28d2642b91e49b7"
+  },
   "256f2178366479a211933701c03518621ed3970289e6a8a43e5a2bcb15e55b5f": {
    "checkpoint": [
     "f22e06e5-3b3f-48d2-a6b9-2f32dc20e707/56320",
@@ -1082,6 +1090,37 @@
      [
       "b4dead3ee091d66ab002a6b8e716c26f4f79e3c931e4be5f48e017ba92f6e960",
       767228907,
+      null
+     ]
+    ]
+   }
+  },
+  "0c1ee5a8ddf4d3aaea3eaa180cdc25a3761c201d": {
+   "messages": {
+    "diff": null,
+    "ids": [
+     "3b61cf0d",
+     "c5a2b4de"
+    ]
+   },
+   "method": "message",
+   "names": [
+    "#39613 Impala model"
+   ],
+   "oid": "4372a461bf5f28e4b85d9e9c9606f7c4d20430e195e4bba87b3db7d76c1f776d",
+   "open": true,
+   "pr": 39613,
+   "since": 1797300943,
+   "size": 766137036,
+   "sources": [
+    "comma:pull"
+   ],
+   "status": "resolved",
+   "tree": {
+    "pkl": [
+     [
+      "18687cf8ad052b1f5f365d7fe6649797222c0f5201717eb8559b8e2321a21258",
+      764648487,
       null
      ]
     ]
@@ -3877,7 +3916,7 @@
     "Impala Model (December 08, 2026)"
    ],
    "oid": "4372a461bf5f28e4b85d9e9c9606f7c4d20430e195e4bba87b3db7d76c1f776d",
-   "open": true,
+   "open": false,
    "pr": 39613,
    "since": 1796835744,
    "size": 766137036,
