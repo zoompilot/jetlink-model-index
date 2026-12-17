@@ -830,6 +830,14 @@
    },
    "library": "0554a9c495a18d84"
   },
+  "43c97fabde70ec807495686031a7e3900a9762a98074e2c6f2c27b1a88662adc": {
+   "checkpoint": [
+    "817790d4-5c07-4489-93d1-d96f3608f42d/56320",
+    "7b28765f-05db-4829-9f83-ad42645e1906/24576"
+   ],
+   "full": {},
+   "library": "131d0fe6c9d3e8e6"
+  },
   "449d3c61c1c64e054f34f42a64313ee5525c3ebcbeb0452dfc89c0f4c69fbf56": {
    "checkpoint": [
     "f22e06e5-3b3f-48d2-a6b9-2f32dc20e707/56320",
@@ -1193,6 +1201,10 @@
   "sunnypilot:0ee511a7f230d5055e0ad0a4861a3c38f9d421a73721618f1fbb4dc50a04ae97": {
    "full": {},
    "library": "5020845f15176f18"
+  },
+  "sunnypilot:3ca8a674f00885aa29f0123931843338957b5699567880f345e435ab1fcbf466": {
+   "full": {},
+   "library": "131d0fe6c9d3e8e6"
   },
   "sunnypilot:9be99d2ffbdc5ec2183f48d1342bceca629b4717339d81b509a426c35b7c73e0": {
    "full": {},
@@ -2318,6 +2330,70 @@
      [
       "e00a53cb9c64fe70a58224bc7879e5ea1b7e18baa7710f0929bf4f2e4537a468",
       776612574,
+      null
+     ]
+    ]
+   }
+  },
+  "3ebd4a0ed5f61942aa27f1f69739547b371191b2": {
+   "ambiguous": [
+    "1c0b59d6b9e5a499cf491bdd7020303f30bd2b022a5fba68ca57d42f4cb2627d",
+    "d7767e9228fd795b4221a40d35812819a9bb139917e2030064e9205d3b2572a9",
+    "4372a461bf5f28e4b85d9e9c9606f7c4d20430e195e4bba87b3db7d76c1f776d"
+   ],
+   "artifacts": [
+    [
+     "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Impala%20Model%20v1.3%20%28December%2017%2C%202026%29-942/driving_impala_model_v1_3_december_17_2026_tinygrad.pkl",
+     "3ca8a674f00885aa29f0123931843338957b5699567880f345e435ab1fcbf466"
+    ]
+   ],
+   "listing": {
+    "driving_models_chestnut_v28": {
+     "build_time": "2026-12-17T19:59:35Z",
+     "display_name": "Impala Model v1.3 (December 17, 2026)",
+     "environment": "development",
+     "generation": "12",
+     "index": 30,
+     "is_20hz": true,
+     "minimum_selector_version": "21",
+     "overrides": {
+      "folder": "2026 Deep RL Models",
+      "lat": ".0",
+      "long": ".3"
+     },
+     "runner": "tinygrad",
+     "short_name": "IMV1.3"
+    }
+   },
+   "messages": {
+    "diff": null,
+    "ids": [
+     "7b28765f",
+     "0468a55e",
+     "3b61cf0d",
+     "c5a2b4de"
+    ]
+   },
+   "method": "message",
+   "names": [
+    "#39613 Impala model",
+    "Impala Model v1.3 (December 17, 2026)"
+   ],
+   "oid": "1c0b59d6b9e5a499cf491bdd7020303f30bd2b022a5fba68ca57d42f4cb2627d",
+   "open": true,
+   "pr": 39613,
+   "since": 1797539945,
+   "size": 764143646,
+   "sources": [
+    "comma:pull",
+    "sunnypilot:driving_models_chestnut_v28.json"
+   ],
+   "status": "resolved",
+   "tree": {
+    "pkl": [
+     [
+      "43c97fabde70ec807495686031a7e3900a9762a98074e2c6f2c27b1a88662adc",
+      762233358,
       null
      ]
     ]
@@ -5007,7 +5083,7 @@
     "Impala Model v1.2 (December 16, 2026)"
    ],
    "oid": "1c0b59d6b9e5a499cf491bdd7020303f30bd2b022a5fba68ca57d42f4cb2627d",
-   "open": true,
+   "open": false,
    "pr": 39613,
    "since": 1797496661,
    "size": 764143646,

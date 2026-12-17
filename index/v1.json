@@ -2,19 +2,19 @@
  "default": "be5faaedf153f7f1d1303d2b74f20b1b784605aa",
  "models": [
   {
-   "build_time": "2026-12-17T04:07:15Z",
+   "build_time": "2026-12-17T19:59:35Z",
    "catalog": "driving_models_chestnut_v28",
    "environment": "development",
    "folder": "2026 Deep RL Models",
    "generation": "12",
-   "index": 29,
+   "index": 30,
    "is_20hz": true,
    "minimum_selector_version": "21",
-   "name": "Impala Model v1.2 (December 16, 2026)",
+   "name": "Impala Model v1.3 (December 17, 2026)",
    "oid": "1c0b59d6b9e5a499cf491bdd7020303f30bd2b022a5fba68ca57d42f4cb2627d",
-   "ref": "d26b88a9f5e5634db05c3dc289284d67132e2e0a",
+   "ref": "3ebd4a0ed5f61942aa27f1f69739547b371191b2",
    "runner": "tinygrad",
-   "short_name": "IMV1.2",
+   "short_name": "IMV1.3",
    "size": 764143646
   },
   {
@@ -675,6 +675,12 @@
    "method": "weights",
    "oid": "c7b300083b8dd6ce17545ef52edb6b577e3a805e6372f9f9343090604690242f",
    "size": 766320181
+  },
+  "3ebd4a0ed5f61942aa27f1f69739547b371191b2": {
+   "ambiguous": true,
+   "method": "message",
+   "oid": "1c0b59d6b9e5a499cf491bdd7020303f30bd2b022a5fba68ca57d42f4cb2627d",
+   "size": 764143646
   },
   "46d78b8de0c7db5009239ab0439d9fe80e2e7ad8": {
    "method": "weights",
