@@ -2380,7 +2380,7 @@
     "Impala Model v1.3 (December 17, 2026)"
    ],
    "oid": "1c0b59d6b9e5a499cf491bdd7020303f30bd2b022a5fba68ca57d42f4cb2627d",
-   "open": true,
+   "open": false,
    "pr": 39613,
    "since": 1797539945,
    "size": 764143646,
@@ -3386,6 +3386,42 @@
      [
       "f0667cf6cf7827db467f7a5212620b876477cfea172257dcd97e26132344a3a4",
       775663355,
+      null
+     ]
+    ]
+   }
+  },
+  "7b463c9ba4eef682ba179e5ac24da4110d65d573": {
+   "ambiguous": [
+    "1c0b59d6b9e5a499cf491bdd7020303f30bd2b022a5fba68ca57d42f4cb2627d",
+    "d7767e9228fd795b4221a40d35812819a9bb139917e2030064e9205d3b2572a9",
+    "4372a461bf5f28e4b85d9e9c9606f7c4d20430e195e4bba87b3db7d76c1f776d"
+   ],
+   "messages": {
+    "diff": null,
+    "ids": [
+     "7b28765f",
+     "0468a55e",
+     "3b61cf0d",
+     "c5a2b4de"
+    ]
+   },
+   "method": "message",
+   "names": [
+    "Impala model (#39613)"
+   ],
+   "oid": "1c0b59d6b9e5a499cf491bdd7020303f30bd2b022a5fba68ca57d42f4cb2627d",
+   "since": 1797554943,
+   "size": 764143646,
+   "sources": [
+    "comma:master"
+   ],
+   "status": "resolved",
+   "tree": {
+    "pkl": [
+     [
+      "43c97fabde70ec807495686031a7e3900a9762a98074e2c6f2c27b1a88662adc",
+      762233358,
       null
      ]
     ]
