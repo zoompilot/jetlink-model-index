@@ -1415,6 +1415,32 @@
    ],
    "status": "unavailable"
   },
+  "173a91b7d7a7f4c3e8b9de792c29765ae1c60dc7": {
+   "messages": {
+    "diff": null,
+    "ids": []
+   },
+   "names": [
+    "#39712 modeld: bump tinygrad for the Chestnut cache invalidation fix"
+   ],
+   "open": false,
+   "pr": 39712,
+   "reason": "its weights match no known ONNX; it was built from checkpoint 7b28765f-05db-4829-9f83-ad42645e1906/24576, which comma has not published",
+   "since": 1797903573,
+   "sources": [
+    "comma:pull"
+   ],
+   "status": "unresolved",
+   "tree": {
+    "pkl": [
+     [
+      "783a98750558ec313a4896833210c2f0c836facf594c6a08f5d8d030266a4ce1",
+      762157906,
+      null
+     ]
+    ]
+   }
+  },
   "17476effed0a1433ea596c79a581f150ce54fa5f": {
    "method": "weights",
    "names": [
@@ -3915,6 +3941,30 @@
     ]
    }
   },
+  "91a66769c5749449798f226acbb2811414018025": {
+   "messages": {
+    "diff": null,
+    "ids": []
+   },
+   "names": [
+    "modeld: bump tinygrad for the Chestnut cache invalidation fix (#39712)"
+   ],
+   "reason": "its weights match no known ONNX; it was built from checkpoint 7b28765f-05db-4829-9f83-ad42645e1906/24576, which comma has not published",
+   "since": 1797903573,
+   "sources": [
+    "comma:master"
+   ],
+   "status": "unresolved",
+   "tree": {
+    "pkl": [
+     [
+      "783a98750558ec313a4896833210c2f0c836facf594c6a08f5d8d030266a4ce1",
+      762157906,
+      null
+     ]
+    ]
+   }
+  },
   "963f3f4fdc43ff633231e90bf1c33ec861d4eb1e": {
    "method": "weights",
    "names": [
@@ -5487,7 +5537,7 @@
    "names": [
     "#39712 modeld: bump tinygrad for the Chestnut cache invalidation fix"
    ],
-   "open": true,
+   "open": false,
    "pr": 39712,
    "reason": "its weights match no known ONNX; it was built from checkpoint 7b28765f-05db-4829-9f83-ad42645e1906/24576, which comma has not published",
    "since": 1797880584,
