@@ -2829,6 +2829,22 @@
     ]
    }
   },
+  "5424660016e804bf654f1b6e14bf54538ba7b841": {
+   "names": [
+    "#39746 modeld: bump to upstream tinygrad and use safetensors"
+   ],
+   "open": false,
+   "pr": 39746,
+   "reason": "no big model ONNX or pkl at this commit",
+   "since": 1798048752,
+   "sources": [
+    "comma:pull"
+   ],
+   "status": "unresolved",
+   "tree": {
+    "none": true
+   }
+  },
   "57a0a395cad83c026405fa460e5e542791d1ffd1": {
    "artifacts": [
     [
@@ -4783,6 +4799,20 @@
      1757861459,
      "openpilot/selfdrive/modeld/models/big_driving_supercombo.onnx"
     ]
+   }
+  },
+  "be1122d0cb537f0831b505df0b3ed4931d1f3dc6": {
+   "names": [
+    "modeld: bump to upstream tinygrad and use safetensors (#39746)"
+   ],
+   "reason": "no big model ONNX or pkl at this commit",
+   "since": 1798048752,
+   "sources": [
+    "comma:master"
+   ],
+   "status": "unresolved",
+   "tree": {
+    "none": true
    }
   },
   "be5faaedf153f7f1d1303d2b74f20b1b784605aa": {
