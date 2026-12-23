@@ -981,6 +981,14 @@
    },
    "library": "0554a9c495a18d84"
   },
+  "8e0282c3a3d8dc6a1e355f947cec0df80ef6a5d21f0ce373edb8e23ec6543476": {
+   "checkpoint": [
+    "817790d4-5c07-4489-93d1-d96f3608f42d/56320",
+    "7b28765f-05db-4829-9f83-ad42645e1906/24576"
+   ],
+   "full": {},
+   "library": "131d0fe6c9d3e8e6"
+  },
   "9160ccee6245e37e6b9c63cc7dcb18b6ee98a1ed205c65e5bf8a258283448389": {
    "checkpoint": [
     "f22e06e5-3b3f-48d2-a6b9-2f32dc20e707/56320",
@@ -4185,6 +4193,32 @@
     ]
    }
   },
+  "9ebd814c5d4d9d9e8a3c0897f9acb1105cfb3ad1": {
+   "messages": {
+    "diff": null,
+    "ids": []
+   },
+   "names": [
+    "#39736 modeld: bump tinygrad to use upstream QCOM ordering"
+   ],
+   "open": false,
+   "pr": 39736,
+   "reason": "its weights match no known ONNX; it was built from checkpoint 7b28765f-05db-4829-9f83-ad42645e1906/24576, which comma has not published",
+   "since": 1798021808,
+   "sources": [
+    "comma:pull"
+   ],
+   "status": "unresolved",
+   "tree": {
+    "pkl": [
+     [
+      "8e0282c3a3d8dc6a1e355f947cec0df80ef6a5d21f0ce373edb8e23ec6543476",
+      762157659,
+      null
+     ]
+    ]
+   }
+  },
   "9fba666fd485983b5849dfc62550fa1fd37fe338": {
    "method": "weights",
    "names": [
@@ -4202,6 +4236,30 @@
      [
       "f0667cf6cf7827db467f7a5212620b876477cfea172257dcd97e26132344a3a4",
       775663355,
+      null
+     ]
+    ]
+   }
+  },
+  "9fc00bcbbebb80f442c6e84a67ac8b4d1ef2b3c5": {
+   "messages": {
+    "diff": null,
+    "ids": []
+   },
+   "names": [
+    "modeld: bump tinygrad to use upstream QCOM ordering (#39736)"
+   ],
+   "reason": "its weights match no known ONNX; it was built from checkpoint 7b28765f-05db-4829-9f83-ad42645e1906/24576, which comma has not published",
+   "since": 1798021808,
+   "sources": [
+    "comma:master"
+   ],
+   "status": "unresolved",
+   "tree": {
+    "pkl": [
+     [
+      "8e0282c3a3d8dc6a1e355f947cec0df80ef6a5d21f0ce373edb8e23ec6543476",
+      762157659,
       null
      ]
     ]
